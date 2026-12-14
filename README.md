@@ -7,6 +7,7 @@ Skills gratuitas para Claude, creadas por Paula Pinzón, autora de *IA para Crea
 | Skill | Para qué sirve |
 |---|---|
 | [video-por-cuadros-clave](video-por-cuadros-clave/SKILL.md) | Evita que tus videos con IA se deformen: primero la imagen inicial y la final, después el video entre las dos. |
+| [humanizador](humanizador/) | Textos con IA que suenan a ti: aprende tu voz y quita las frases de máquina. Publicada el 14 de diciembre de 2026. |
 
 ## Cómo instalarlas en Claude
 
